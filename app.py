@@ -62,7 +62,7 @@ def status(soh: float) -> str:
     if soh >= 90:
         return "Healthy"
     if soh >= EOL:
-        return "dipesh chamr"
+        return "Degrading"
     return "End of life"
 
 
