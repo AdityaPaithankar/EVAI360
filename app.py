@@ -9,7 +9,7 @@ import pandas as pd
 import streamlit as st
 
 MODEL_PATH = "soh_model.joblib"
-EOL = 80.0  # end-of-life threshold, % SOH
+EOL = 60.0  # end-of-life threshold, % SOH
 
 REQUIRED = [
     "battery_id", "cycle", "temp_avg", "temp_max", "charge_c_rate",
