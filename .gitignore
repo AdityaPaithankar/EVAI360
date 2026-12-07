@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv*/
+.ipynb_checkpoints/
+.env
+soh_predictions.csv
+test_features.csv
